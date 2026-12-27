@@ -1,5 +1,7 @@
 # Health Insurance Policy Manager
 
+![Insurance Policy Manager: C++17 with a hand-written linked list, queue and stack](docs/cover.jpg)
+
 A C++17 console program that manages health insurance policies and claims. It was a team project for a Data Structures course at IPB University, and the core data structures are written by hand.
 
 ## What it does
